@@ -1,0 +1,6 @@
+train: ../datasets/mask/train/images
+val: ../datasets/mask/valid/images
+test: ../datasets/mask/test/images
+
+nc: 2
+names: ['mask', 'no-mask']
